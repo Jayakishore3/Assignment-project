@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cm_medications",
+  "source_file": "CM dataset.sas",
+  "source_blob_sha": "48071531c6dd30656f5149d96bd6b84ed3af06a3",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM CM (Concomitant Medications) domain builder: PROC SORT + coded-value lookup tables for dose units/frequency/route + partial-date parsing that branches on length(cmstdt) (4-char year-only, 7-char year-month, 9-char full date), unmodified from source. crfdata.cm and crfdata.dm (external libname, not in repo) replaced with a 3-row mock CRF extract in autoexec.sas exercising all three date-length branches; sdtm libname and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added to produce a visible listing."
+}

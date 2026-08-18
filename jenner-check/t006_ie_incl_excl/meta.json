@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ie_incl_excl",
+  "source_file": "IE.sas",
+  "source_blob_sha": "81a665106367562a92b85d7d82fb9bd73615919d",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM IE (Inclusion/Exclusion Criteria) domain builder: criterion-code -> IETEST text lookup, INCLUSION/EXCLUSION category assignment, visit-number backfill, and first-per-subject/first-per-criterion dedup, unmodified from source. crfdata.ie, crfdata.visit and crfdata.dm (external libname, not in repo) replaced with small mock CRF extracts in autoexec.sas; sdtm libname and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added for a visible listing."
+}

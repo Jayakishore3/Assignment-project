@@ -1,0 +1,12 @@
+
+Study Identifier  Domain Abbreviation  Unique Subject Identifier  Sequence Number  Reported Term for the Disposition Event  Standardized Disposition Term  Category for Disposition Event  Subcategory for Disposition Event      Epoch  Start Date/Time of Disposition Event
+----------------  -------------------  -------------------------  ---------------  ---------------------------------------  -----------------------------  ------------------------------  ---------------------------------  ---------  ------------------------------------
+STUDY01           DS                   STUDY01-1-101                            1  INFORM CONSENT OBTAINED                  INFORM CONSENT OBTAINED        PROTOCOL MILESTONE                                                 SCREENING  2023-01-05
+STUDY01           DS                   STUDY01-1-101                            2  RANDOMIZED                               RANDOMIZED                     PROTOCOL MILESTONE                                                 TREATMENT  2023-01-10
+STUDY01           DS                   STUDY01-1-101                            3  ENTERED INTO TRIAL                       ENTRY INTO TRIAL               PROTOCOL MILESTONE                                                 TREATMENT  2023-01-10
+STUDY01           DS                   STUDY01-1-101                            4  COMPLETED                                COMPLETED                      DISPOSITION EVENT               STUDY PARTICIPATION                TREATMENT  2023-03-10
+STUDY01           DS                   STUDY01-1-102                            1  INFORM CONSENT OBTAINED                  INFORM CONSENT OBTAINED        PROTOCOL MILESTONE                                                 SCREENING  2023-01-06
+STUDY01           DS                   STUDY01-1-102                            2  RANDOMIZED                               RANDOMIZED                     PROTOCOL MILESTONE                                                 TREATMENT  2023-01-11
+STUDY01           DS                   STUDY01-1-102                            3  ENTERED INTO TRIAL                       ENTRY INTO TRIAL               PROTOCOL MILESTONE                                                 TREATMENT  2023-01-11
+STUDY01           DS                   STUDY01-1-102                            4  PROTOCOL VIOLATION                       PROTOCOL VIOLATION             DISPOSITION EVENT               STUDY PARTICIPATION                TREATMENT  2023-02-20
+

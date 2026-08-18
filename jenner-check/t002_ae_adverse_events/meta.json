@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ae_adverse_events",
+  "source_file": "AE dataset.sas",
+  "source_blob_sha": "75099979b48f4fa012f2ff15ac54b6d716ed08f4",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM AE (Adverse Events) domain builder: PROC SORT + coded-value recoding (severity/seriousness/action/causality/outcome/criteria flags) + BY-group AESEQ numbering + epoch derivation, unmodified from source (one mojibake byte in a literal 'follow up' string, from the source file's encoding, corrected). crfdata.ae and crfdata.dm (external libname, not in repo) replaced with small mock CRF extracts in autoexec.sas; sdtm libname and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added to produce a visible listing."
+}
