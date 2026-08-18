@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ds_disposition",
+  "source_file": "DS dataset.sas",
+  "source_blob_sha": "5a39efe686f6225f2c6ebe754f2da5b1e2de2a77",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM DS (Disposition) domain builder: stacks four protocol-milestone sources (informed consent, randomization, trial entry/exposure, disposition/completion) with by-group DSSEQ numbering and epoch derivation, unmodified from source logic. crfdata.consent/rand/expo/disposit/dm (external libname, not in repo) replaced with small mock CRF extracts in autoexec.sas; sdtm/xpt libnames and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets. One unreferenced variable ('retrn', evidently a truncated copy of 'retrndt' two tokens over) was dropped from a DROP list to keep the bundle clean -- see run-log notes for the exit_code side effect this exposed in Jenner, filed separately as a regression test. Scoped to 4 of the source's 5 stacked milestone datasets (crfdata.ae/disposit's AE-linked disposition branch omitted) to keep the mock data compact; the domain-building technique (stack + BY-group SEQ + epoch) is fully exercised."
+}

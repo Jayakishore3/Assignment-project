@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_vs_vitals",
+  "source_file": "VS dataset.sas",
+  "source_blob_sha": "4c294bbc1bf9a8d706789778910c41bf43528a1a",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM VS (Vital Signs) domain builder: PROC SORT + PROC TRANSPOSE (temp/sysbp/diabp/pulse) + merge/labeling into the VS domain shape, unmodified from source. crfdata.vitals (external libname, not in repo) replaced with a 4-row mock CRF vitals extract in autoexec.sas; sdtm/xpt libnames and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added to produce a visible listing."
+}

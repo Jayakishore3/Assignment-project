@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T16:20:00Z",
+  "_captured_run_id": "r_42d7107281c04be28072796ad2f98a6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TRANSPOSE data=raw",
+    "NOTE: Wrote Vs (16 rows, 14 columns).",
+    "NOTE: PROC PRINT completed: 16 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_dm_demographics",
+  "source_file": "DM dataset.sas",
+  "source_blob_sha": "4828cf653593667ae742583226716a84231d71ff",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM DM (Demographics) domain builder -- the repo's central script, covering race/ethnicity recoding, reference-date derivation (RFSTDTC/RFENDTC/RFXSTDTC/RFXENDTC/RFICDTC/RFPENDTC), a death-date backfill that cross-checks both the disposition dataset (ds in 8,9,10) and the adverse-events dataset (crit5=1) for whichever has DTHDTC, age calculation, and a final PROC SQL step that creates the labeled DM table, unmodified from source except one dataset option quoted (label=Demographics -> label=\"Demographics\"; SAS 9.4 requires LABEL= to take a quoted string, so the bareword form was invalid SAS, verified via sas-expert). crfdata.dm/expo/consent/disposit/ae/visit/dosing/rand (external libname, not in repo) replaced with eight small mock CRF extracts in autoexec.sas, including one subject who dies on-study so the DTHDTC/DTHFL branch is exercised; sdtm/xpt libnames and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added for a visible listing."
+}

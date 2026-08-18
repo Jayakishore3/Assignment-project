@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T16:40:00Z",
+  "_captured_run_id": "r_bf387561b580467eac1882bb202ec9b3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA new1",
+    "NOTE: DATA Cm",
+    "NOTE: PROC PRINT completed: 3 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

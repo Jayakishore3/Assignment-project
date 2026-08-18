@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ex_exposure",
+  "source_file": "EX dataset.sas",
+  "source_blob_sha": "6c1b237172d1e7faed84489a8f2435cab0c9f618",
+  "source_commit": "c491882101a5aab91162e4dfcd3e81873dfc48ce",
+  "notes": "SDTM EX (Exposure) domain builder: merges CRF exposure records with the DM domain's arm code, resolves armcd -> treatment name/dose lookup, derives EXSTDY/EXENDY study-day offsets and epoch, unmodified from source (one mojibake byte in a literal 'Follow up' string, from the source file's encoding, corrected). crfdata.expo (external libname, not in repo) replaced with a 2-row mock CRF extract; sdtm.dm replaced with a small hand-built reference table carrying just the columns this script reads (studyid/armcd/rfstdtc/rfendtc), standing in for the DM domain this script normally reads once DM has already been derived (see the DM/VS/AE/CM/DS bundles for how sibling domains are built the same way). sdtm/xpt libnames and XPORT export (hardcoded Windows paths) dropped in favor of WORK datasets; PROC PRINT added for a visible listing."
+}
